@@ -40,7 +40,7 @@
   "dependencies": {
     "@chat-adapter/telegram": "4.41.1",
     "@clack/core": "^1.2.0",
-    "@clack/prompts": "^1.2.0",
+    "@clack/prompts": "^1.9.0",
     "@onecli-sh/sdk": "2.2.1",
     "@nats-io/jetstream": "3.5.0",
     "@nats-io/transport-node": "3.5.0",
